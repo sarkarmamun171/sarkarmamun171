@@ -1,4 +1,4 @@
-# Hi there, I'm Sarkar Mamun 👋
+# Hi there, I'm Sarkar Mamun
 
 ### 🚀 Full-Stack PHP & Laravel Developer
 A dedicated web developer passionate about building scalable web applications, supply chain solutions, and multi-vendor platforms. 
