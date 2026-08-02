@@ -1,7 +1,7 @@
 # Hi there, I'm Sarkar Mamun 👋
 
 ### 🚀 Full-Stack PHP & Laravel Developer
-A dedicated web developer passionate about building scalable web applications, supply chain solutions, and multi-vendor platforms. 
+A dedicated web developer passionate about building scalable web applications, supply chain solutions, and multi-vendor platforms.
 
 ---
 
@@ -22,14 +22,38 @@ A dedicated web developer passionate about building scalable web applications, s
 ---
 
 ### 🛠️ Tech Stack & Skills
-- **Backend:** PHP 8.x, Laravel Framework
-- **Database:** MySQL
-- **Frontend & Tools:** JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS, Blade
-- **Tools:** Git, GitHub, Postman, Composer
+
+**Backend & Languages**
+<p align="left">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+**Database**
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+**Frontend & Styling**
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
+**Tools & Ecosystem**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
+</p>
 
 ---
 
-### 📊 GitHub Stats & Streak
+### 📊 GitHub Stats & Activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarkarmamun171&theme=dark" alt="GitHub Streak" width="48%" />
